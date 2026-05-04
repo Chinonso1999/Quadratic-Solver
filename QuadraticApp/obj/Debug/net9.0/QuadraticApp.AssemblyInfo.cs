@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("QuadraticApp")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+deb6780cfd816595eeab5928aa17daf9fd32b195")]
 [assembly: System.Reflection.AssemblyProductAttribute("QuadraticApp")]
 [assembly: System.Reflection.AssemblyTitleAttribute("QuadraticApp")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

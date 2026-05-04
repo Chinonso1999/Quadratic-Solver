@@ -12,3 +12,4 @@ C:\Users\Alich\Desktop\Quadratic Solver\QuadraticApp\obj\Debug\net9.0\refint\Qua
 C:\Users\Alich\Desktop\Quadratic Solver\QuadraticApp\obj\Debug\net9.0\QuadraticApp.pdb
 C:\Users\Alich\Desktop\Quadratic Solver\QuadraticApp\obj\Debug\net9.0\QuadraticApp.genruntimeconfig.cache
 C:\Users\Alich\Desktop\Quadratic Solver\QuadraticApp\obj\Debug\net9.0\ref\QuadraticApp.dll
+C:\Users\Alich\Desktop\Quadratic Solver\QuadraticApp\obj\Debug\net9.0\QuadraticApp.sourcelink.json

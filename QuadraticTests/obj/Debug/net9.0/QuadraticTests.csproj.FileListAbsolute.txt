@@ -103,3 +103,4 @@ C:\Users\Alich\Desktop\Quadratic Solver\QuadraticTests\obj\Debug\net9.0\refint\Q
 C:\Users\Alich\Desktop\Quadratic Solver\QuadraticTests\obj\Debug\net9.0\QuadraticTests.pdb
 C:\Users\Alich\Desktop\Quadratic Solver\QuadraticTests\obj\Debug\net9.0\QuadraticTests.genruntimeconfig.cache
 C:\Users\Alich\Desktop\Quadratic Solver\QuadraticTests\obj\Debug\net9.0\ref\QuadraticTests.dll
+C:\Users\Alich\Desktop\Quadratic Solver\QuadraticTests\obj\Debug\net9.0\QuadraticTests.sourcelink.json
