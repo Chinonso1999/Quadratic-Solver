@@ -1,0 +1,14 @@
+C:\Users\Alich\Desktop\Quadratic Solver\QuadraticApp\bin\Debug\net9.0\QuadraticApp.exe
+C:\Users\Alich\Desktop\Quadratic Solver\QuadraticApp\bin\Debug\net9.0\QuadraticApp.deps.json
+C:\Users\Alich\Desktop\Quadratic Solver\QuadraticApp\bin\Debug\net9.0\QuadraticApp.runtimeconfig.json
+C:\Users\Alich\Desktop\Quadratic Solver\QuadraticApp\bin\Debug\net9.0\QuadraticApp.dll
+C:\Users\Alich\Desktop\Quadratic Solver\QuadraticApp\bin\Debug\net9.0\QuadraticApp.pdb
+C:\Users\Alich\Desktop\Quadratic Solver\QuadraticApp\obj\Debug\net9.0\QuadraticApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Alich\Desktop\Quadratic Solver\QuadraticApp\obj\Debug\net9.0\QuadraticApp.AssemblyInfoInputs.cache
+C:\Users\Alich\Desktop\Quadratic Solver\QuadraticApp\obj\Debug\net9.0\QuadraticApp.AssemblyInfo.cs
+C:\Users\Alich\Desktop\Quadratic Solver\QuadraticApp\obj\Debug\net9.0\QuadraticApp.csproj.CoreCompileInputs.cache
+C:\Users\Alich\Desktop\Quadratic Solver\QuadraticApp\obj\Debug\net9.0\QuadraticApp.dll
+C:\Users\Alich\Desktop\Quadratic Solver\QuadraticApp\obj\Debug\net9.0\refint\QuadraticApp.dll
+C:\Users\Alich\Desktop\Quadratic Solver\QuadraticApp\obj\Debug\net9.0\QuadraticApp.pdb
+C:\Users\Alich\Desktop\Quadratic Solver\QuadraticApp\obj\Debug\net9.0\QuadraticApp.genruntimeconfig.cache
+C:\Users\Alich\Desktop\Quadratic Solver\QuadraticApp\obj\Debug\net9.0\ref\QuadraticApp.dll

@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v9.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v9.0": {
+      "QuadraticApp/1.0.0": {
+        "runtime": {
+          "QuadraticApp.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "QuadraticApp/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
